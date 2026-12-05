@@ -3,7 +3,7 @@
 # 🧪 A.C.L — Android Command Lab
 
 **Визуальный конструктор быстрых команд и умных фоновых автоматизаций для Android без программирования.**  
-Построен на **Kotlin + Jetpack Compose** в стиле **Liquid Glass**.
+Построен на **Kotlin + Jetpack Compose**.
 
 [![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026–35)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ismusic2228-cyber/A.C.L/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)

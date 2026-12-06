@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A.C.L</string>
+    <string name="accessibility_service_label">A.C.L App Monitor</string>
+    <string name="accessibility_service_description">Detects when selected apps are opened to trigger personal automations, and performs optional navigation actions like Back, Home, or Screenshot.</string>
+    <string name="quick_tile_label">A.C.L</string>
+    <string name="widget_name">A.C.L Grid</string>
+    <string name="widget_description">Quickly run your favorite shortcuts from the home screen.</string>
+    <string name="widget_open_all">All ›</string>
+    <string name="widget_empty">Mark shortcuts as "Show in Widget" inside the app</string>
+
+    <!-- Navigation -->
+    <string name="nav_shortcuts">Shortcuts</string>
+    <string name="nav_automation">Automation</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_logs">Activity</string>
+
+    <!-- Common -->
+    <string name="search_hint">Search shortcuts or actions…</string>
+    <string name="create_shortcut">New Shortcut</string>
+    <string name="create_automation">New Automation</string>
+    <string name="run">Run</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="done">Done</string>
+    <string name="close">Close</string>
+    <string name="ok">OK</string>
+    <string name="pin_to_home">Add to Home Screen</string>
+    <string name="export_json">Export JSON</string>
+    <string name="import_json">Import JSON</string>
+    <string name="settings_permissions">Permissions &amp; System</string>
+
+    <!-- Notifications & Services -->
+    <string name="channel_automation_service">Automation Service</string>
+    <string name="channel_shortcut_alerts">Shortcut Alerts</string>
+    <string name="channel_automation_confirm">Automation Prompts</string>
+    <string name="fgs_notification_title">Shortcuts Automation Active</string>
+    <string name="fgs_notification_text">Listening for battery, charging, Wi-Fi, and Bluetooth triggers</string>
+    <string name="confirm_automation_title">Run automation "%1$s"?</string>
+    <string name="confirm_automation_action">Run Now</string>
+
+    <!-- Editor -->
+    <string name="shortcut_name_label">Shortcut Name</string>
+    <string name="add_action">Add Action</string>
+    <string name="variables_hint">Variables: {{PreviousOutput}}, {{Clipboard}}, {{BatteryLevel}}, {{CurrentDate}}, {{ShareInput}}</string>
+    <string name="show_in_widget">Show in Home Widget</string>
+    <string name="show_in_share_sheet">Show in Share Sheet</string>
+    <string name="set_as_quick_tile">Assign to Quick Settings Tile</string>
+    <string name="branch_then">Then</string>
+    <string name="branch_else">Otherwise</string>
+    <string name="branch_loop_body">Do</string>
+    <string name="steps_count">%1$d actions</string>
+    <string name="empty_shortcuts">No shortcuts yet. Tap + or pick from the Gallery.</string>
+    <string name="empty_automations">No automations yet. Create triggers for time, battery, Wi-Fi, apps, NFC, or location.</string>
+    <string name="empty_logs">No runs recorded yet.</string>
+    <string name="clear_logs">Clear History</string>
+    <string name="gallery_subtitle">Ready-to-use workflows inspired by iOS Shortcuts</string>
+    <string name="added_from_gallery">Added "%1$s" to Shortcuts</string>
+    <string name="running_status">Running…</string>
+    <string name="execution_success">Completed in %1$d ms</string>
+    <string name="execution_failed">Failed: %1$s</string>
+</resources>

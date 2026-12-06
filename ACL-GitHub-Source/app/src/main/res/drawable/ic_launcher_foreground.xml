@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Translucent glass flask body -->
+    <path
+        android:fillColor="#30FFFFFF"
+        android:strokeColor="#F8FAFC"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:pathData="M44,45 L64,45 A2.2,2.2 0 0 1 64,49.4 L61,49.4 L61,56.5 L74.5,77.5 A4.8,4.8 0 0 1 70.4,84.8 L37.6,84.8 A4.8,4.8 0 0 1 33.5,77.5 L47,56.5 L47,49.4 L44,49.4 A2.2,2.2 0 0 1 44,45 Z" />
+
+    <!-- Glowing liquid inside flask -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M43.2,64.5 Q54,62 64.8,64.5 L72.4,76.6 A2.6,2.6 0 0 1 70.2,80.6 L37.8,80.6 A2.6,2.6 0 0 1 35.6,76.6 Z" />
+
+    <!-- Bubbles inside liquid -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M46,74.5 m-2.6,0 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0 M58,76 m-2.0,0 a2.0,2.0 0 1 0 4.0,0 a2.0,2.0 0 1 0 -4.0,0 M53,69 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0" />
+
+    <!-- Main Android-head bubble rising from flask -->
+    <path
+        android:fillColor="#3DDC84"
+        android:strokeColor="#D1FAE5"
+        android:strokeWidth="1.2"
+        android:pathData="M43,41.5 A11,10.5 0 0 1 65,41.5 Z" />
+    <!-- Left & Right Antennas of main Android-head bubble -->
+    <path
+        android:strokeColor="#3DDC84"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M47.8,33.2 L44.4,27.6 M60.2,33.2 L63.6,27.6" />
+    <!-- Eyes of main Android-head bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49.5,37 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 M58.5,37 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0" />
+
+    <!-- Secondary smaller Android-head bubble (top right) -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M65.5,31.5 A5.5,5.2 0 0 1 76.5,31.5 Z" />
+    <path
+        android:strokeColor="#6EE7B7"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M68,27.2 L66.3,24.2 M74,27.2 L75.7,24.2" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M68.8,29.4 m-0.8,0 a0.8,0.8 0 1 0 1.6,0 a0.8,0.8 0 1 0 -1.6,0 M73.2,29.4 m-0.8,0 a0.8,0.8 0 1 0 1.6,0 a0.8,0.8 0 1 0 -1.6,0" />
+
+    <!-- Small glass droplet bubble (top left) -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M37.5,35.5 m-2.6,0 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0" />
+</vector>

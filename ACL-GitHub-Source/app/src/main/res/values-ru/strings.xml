@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A.C.L</string>
+    <string name="accessibility_service_label">Мониторинг приложений (A.C.L)</string>
+    <string name="accessibility_service_description">Отслеживает запуск выбранных приложений для триггеров автоматизации и выполняет системные действия (Назад, Домой, Скриншот).</string>
+    <string name="quick_tile_label">A.C.L</string>
+    <string name="widget_name">Сетка A.C.L</string>
+    <string name="widget_description">Быстрый запуск избранных команд с рабочего стола.</string>
+    <string name="widget_open_all">Все ›</string>
+    <string name="widget_empty">Включите «Показывать в виджете» в настройках команды</string>
+
+    <!-- Navigation -->
+    <string name="nav_shortcuts">Команды</string>
+    <string name="nav_automation">Автоматизация</string>
+    <string name="nav_gallery">Галерея</string>
+    <string name="nav_logs">Журнал</string>
+
+    <!-- Common -->
+    <string name="search_hint">Поиск команд или действий…</string>
+    <string name="create_shortcut">Новая команда</string>
+    <string name="create_automation">Новая автоматизация</string>
+    <string name="run">Запуск</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="duplicate">Дублировать</string>
+    <string name="edit">Изменить</string>
+    <string name="add">Добавить</string>
+    <string name="done">Готово</string>
+    <string name="close">Закрыть</string>
+    <string name="ok">ОК</string>
+    <string name="pin_to_home">На экран «Домой»</string>
+    <string name="export_json">Экспорт JSON</string>
+    <string name="import_json">Импорт JSON</string>
+    <string name="settings_permissions">Разрешения и система</string>
+
+    <!-- Notifications & Services -->
+    <string name="channel_automation_service">Служба автоматизации</string>
+    <string name="channel_shortcut_alerts">Уведомления команд</string>
+    <string name="channel_automation_confirm">Подтверждение автоматизаций</string>
+    <string name="fgs_notification_title">Автоматизация активна</string>
+    <string name="fgs_notification_text">Отслеживание батареи, зарядки, Wi-Fi и Bluetooth</string>
+    <string name="confirm_automation_title">Запустить «%1$s»?</string>
+    <string name="confirm_automation_action">Запустить</string>
+
+    <!-- Editor -->
+    <string name="shortcut_name_label">Название команды</string>
+    <string name="add_action">Добавить действие</string>
+    <string name="variables_hint">Переменные: {{PreviousOutput}}, {{Clipboard}}, {{BatteryLevel}}, {{CurrentDate}}, {{ShareInput}}</string>
+    <string name="show_in_widget">Показывать в виджете</string>
+    <string name="show_in_share_sheet">Показывать в меню «Поделиться»</string>
+    <string name="set_as_quick_tile">Назначить на плитку быстрых настроек</string>
+    <string name="branch_then">То</string>
+    <string name="branch_else">Иначе</string>
+    <string name="branch_loop_body">Выполнить</string>
+    <string name="steps_count">Действий: %1$d</string>
+    <string name="empty_shortcuts">Пока нет команд. Нажмите + или выберите шаблон в Галерее.</string>
+    <string name="empty_automations">Автоматизаций нет. Настройте триггеры по времени, заряду, Wi-Fi, NFC или геозоне.</string>
+    <string name="empty_logs">Запусков пока не было.</string>
+    <string name="clear_logs">Очистить историю</string>
+    <string name="gallery_subtitle">Готовые сценарии в стиле iOS «Команды»</string>
+    <string name="added_from_gallery">Команда «%1$s» добавлена</string>
+    <string name="running_status">Выполнение…</string>
+    <string name="execution_success">Выполнено за %1$d мс</string>
+    <string name="execution_failed">Ошибка: %1$s</string>
+</resources>
